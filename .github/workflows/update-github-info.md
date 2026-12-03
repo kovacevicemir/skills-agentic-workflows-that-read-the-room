@@ -16,6 +16,7 @@ network:
   allowed:
     - github.blog
     - github.com
+    - awesome-copilot.github.com
 tools:
   edit: true
   web-fetch: {}
@@ -31,20 +32,21 @@ safe-outputs:
 # Update GitHub Info
 
 Read `notes/mona-notes.md` and the current `site/content/github-info.md` first.
-Use the web-fetch tool to read both:
+Use the web-fetch tool to read:
 
 - https://github.blog/latest/
 - https://github.blog/changelog/
+- https://awesome-copilot.github.com/workflows/
 
 Identify recent, useful information that helps developers learn GitHub faster
 and fits Mona's editorial angle. Only add or revise content that is supported
 by the fetched official sources, relevant to the page, and not already covered.
 Keep summaries short and practical. Cite each new or materially updated item
-with a link to its GitHub Blog or Changelog source.
+with a link to its supporting source.
 
-Edit only `site/content/github-info.md`. If neither source provides a relevant
-update, or the evidence is insufficient, make no changes and call `noop` with
-a brief reason.
+Edit only `site/content/github-info.md`. If none of these sources provides a
+relevant update, or the evidence is insufficient, make no changes and call
+`noop` with a brief reason.
 
 When you make a meaningful change, open one pull request for Mona to review.
 Summarize the content change and cite its source links in the pull request
